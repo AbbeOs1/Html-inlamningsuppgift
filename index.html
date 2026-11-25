@@ -1,23 +1,69 @@
 <!DOCTYPE html>
-
 <html lang="sv">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="">
-    <title> Sidans namn– Ditt namn</title>
-    <meta name="description" content="En mening om vad sidan innehåller.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om mig – Alex Andersson</title>
+    <meta name="description" content="Digital portfolio för Alex Andersson, systemutvecklare med fokus på tillgänglig webbutveckling och ren kod.">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
 
 <body>
-    <header>
-        <nav aria-label="Huvudmeny">...</nav>
+    <header class="site-header">
+        <nav class="main-nav" aria-label="Huvudmeny">
+            <ul class="main-nav__list">
+                <li class="main-nav__item">
+                    <a class="main-nav__link main-nav__link--active" href="index.html" aria-current="page">Om mig</a>
+                </li>
+                <li class="main-nav__item">
+                    <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+                </li>
+                <li class="main-nav__item">
+                    <a class="main-nav__link" href="projekt.html">Projekt</a>
+                </li>
+                <li class="main-nav__item">
+                    <a class="main-nav__link" href="utbildning.html">Utbildning och erfarenhet</a>
+                </li>
+                <li class="main-nav__item">
+                    <a class="main-nav__link" href="referenser.html">Referenser</a>
+                </li>
+                <li class="main-nav__item">
+                    <a class="main-nav__link" href="kontakt.html">Kontakt</a>
+                </li>
+            </ul>
+        </nav>
     </header>
-    <!-- Flera sematiska taggar för strukturering-->
 
-    <footer>...</footer>
+    <main class="main-content">
+        <section class="about-section" aria-labelledby="about-heading">
+            <h1 id="about-heading" class="about-section__title">Om mig – Alex Andersson</h1>
+            
+            <p class="about-section__intro">
+                Hej! Jag heter Alex Andersson och studerar systemutveckling. Jag brinner för att bygga strukturerade, tillgängliga och användarvänliga webbapplikationer där HTML, CSS och JavaScript har tydligt uppdelade ansvarsområden.
+            </p>
+            
+            <p class="about-section__goal">
+                Efter min utbildning vill jag arbeta som webbutvecklare eller fullstackutvecklare i ett agilt team där jag får bidra med semantisk kod, god tillgänglighet enligt WCAG och samarbete i Git.
+            </p>
+
+            <figure class="profile-figure">
+                <img class="profile-figure__image" src="images/profil.jpg" alt="Porträttbild på Alex Andersson som ler mot kameran framför en ljus bakgrund" width="400" height="400">
+                <figcaption class="profile-figure__caption">Alex Andersson – Systemutvecklarstudent och blivande webbutvecklare.</figcaption>
+            </figure>
+
+            <!-- JS: Visar eller döljer extra bakgrundsinformation om Alex när användaren klickar på knappen -->
+            <button type="button" class="about-section__button" data-js-action="toggle-bio" data-bio-id="extra-info">
+                Läs mer om mina intressen
+            </button>
+            <p class="about-section__extra" data-js-target="bio-details" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="site-footer__text">&copy; 2026 Alex Andersson. Byggd med semantisk HTML, BEM och separation of concerns.</p>
+    </footer>
 </body>
 
 </html>
