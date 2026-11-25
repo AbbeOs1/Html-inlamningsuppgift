@@ -1,0 +1,25 @@
+/* Sidhuvud och navigation */
+.site-header {}
+.main-nav {}
+.main-nav__list {}
+.main-nav__item {}
+.main-nav__link {}
+.main-nav__link--active {}
+
+/* Huvudinnehåll och Om mig */
+.main-content {}
+.about-section {}
+.about-section__title {}
+.about-section__intro {}
+.about-section__goal {}
+.about-section__button {}
+.about-section__extra {}
+
+/* Profilbild */
+.profile-figure {}
+.profile-figure__image {}
+.profile-figure__caption {}
+
+/* Sidfot */
+.site-footer {}
+.site-footer__text {}
