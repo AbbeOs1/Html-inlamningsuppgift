@@ -23,3 +23,21 @@
 /* Sidfot */
 .site-footer {}
 .site-footer__text {}
+
+/* Kompetenser */
+.skills-section {}
+.skills-section__title{}
+.skills-section__intro{}
+.skills-section__groups{}
+
+.skills-filter {}
+.skills-filter__button{}
+.skills-filter__button--active{}
+
+.skill-card{}
+.skill-card__title{}
+.skill-card__list{}
+.skill-card__item{}
+.skill-card__definitions{}
+.skill-card__term{}
+.skill-card__description{}
