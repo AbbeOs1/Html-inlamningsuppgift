@@ -5,13 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kompetenser – Alex Andersson</title>
-    <meta name="description" content="En redovisning av kompetenser som Alex Andersson har, systemutvecklare med fokus på tillgänglig webbutveckling och ren kod.">
+    <meta name="description" content="En redovisning av projekt som systemutvecklaren Alex Andersson har gjort. ">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
 
 <body>
-    <header class="site-header">
+<main>
+    <header class="site-header"> <!-- En navigeringslista över hemsidan -->
         <nav class="main-nav" aria-label="Huvudmeny">
             <ul class="main-nav__list">
                 <li class="main-nav__item">
@@ -63,8 +64,15 @@
         <h3>Projekt 5 - E-handelssystem</h3>
         <p>E-handelssystemet var ett större projekt där jag utvecklade en webbapplikation för försäljning av produkter online. Systemet innehöll funktioner för användarregistrering, inloggning, produktsökning, varukorg och orderhantering. Projektet fokuserade även på säkerhet, databashantering och hur olika delar av ett system samverkar.</p>
      </article>
+
+
      
-     
+     <!-- JS: Visar eller döljer extra bakgrundsinformation om Alex när användaren klickar på knappen -->
+            <button type="button" class="about-section__button" data-js-action="toggle-bio" data-bio-id="extra-info">
+                Läs mer om mina intressen
+            </button>
+            <p class="about-section__extra" data-js-target="bio-details" aria-live="polite"></p>
+</main>
      
      
      <footer class="site-footer">
