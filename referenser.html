@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Referenser och kontakt – Alex Andersson</title>
     <meta name="description"
-        content="Omdömen från handledare och samarbetspartners samt kontaktformulär för att nå Alex Andersson.">
+        content="Omdömen från tidigare handledare och lärare samt kontaktuppgifter och kontaktformulär för Alex Andersson.">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -42,25 +42,26 @@
         <section class="references-section" aria-labelledby="references-heading">
             <h1 id="references-heading" class="references-section__title">Referenser</h1>
             <p class="references-section__intro">
-                Här är omdömen från lärare, handledare och gruppmedlemmar som jag har samarbetat med under mina projekt.
+                Här kan du läsa omdömen från tidigare handledare, lärare och projektkamrater som jag har samarbetat med
+                under studier och arbete.
             </p>
 
             <div class="references-section__list">
                 <article class="reference-card" aria-labelledby="ref-1-author">
-                    <h2 id="ref-1-author" class="reference-card__author">Sara Lindqvist</h2>
-                    <p class="reference-card__role">Handledare inom webbutveckling, Högskolan Dalarna</p>
+                    <h2 id="ref-1-author" class="reference-card__author">Erik Lindqvist</h2>
+                    <p class="reference-card__role">IT-samordnare, Falu Kommun</p>
                     <blockquote class="reference-card__quote">
-                        <p>”Alex tar alltid stort ansvar för kodstruktur, tillgänglighet och att hela teamet förstår hur
-                            lösningen hänger ihop.”</p>
+                        &ldquo;Alex visade stort engagemang och noggrannhet under sitt sommarjobb hos oss. Han är snabb
+                        på att sätta sig in i nya system och bemöter alltid kollegor och användare med tålamod.&rdquo;
                     </blockquote>
                 </article>
 
                 <article class="reference-card" aria-labelledby="ref-2-author">
-                    <h2 id="ref-2-author" class="reference-card__author">Johan Bergström</h2>
-                    <p class="reference-card__role">Projektpartner, Systemutvecklingsprogrammet</p>
+                    <h2 id="ref-2-author" class="reference-card__author">Maria Bergström</h2>
+                    <p class="reference-card__role">Universitetsadjunkt i webbutveckling, Högskolan Dalarna</p>
                     <blockquote class="reference-card__quote">
-                        <p>”Väldigt strukturerad i Git och noggrann med att separera HTML, CSS och JavaScript på ett
-                            sätt som gör det lätt att bygga vidare.”</p>
+                        &ldquo;En strukturerad student med god förståelse för semantisk HTML, tillgänglighet och hur man
+                        samarbetar effektivt i grupp med Git.&rdquo;
                     </blockquote>
                 </article>
             </div>
@@ -70,10 +71,12 @@
             <h2 id="contact-heading" class="contact-section__title">Kontakta mig</h2>
             <p class="contact-section__links">
                 E-post: <a class="contact-section__link"
-                    href="mailto:alexandersson@gmail.com">alexandersson@gmail.com</a><br>
-                LinkedIn: <a class="contact-section__link" href="https://www.linkedin.com">Alex Andersson</a>
+                    href="mailto:alexandersson@gmail.com">alexandersson@gmail.com</a>
             </p>
-
+            <p class="contact-section__links">
+                LinkedIn: <a class="contact-section__link" href="https://www.linkedin.com" target="_blank"
+                    rel="noopener noreferrer">Alex Andersson på LinkedIn</a>
+            </p>
             <p class="contact-section__intro">
                 Vill du boka ett möte, ställa en fråga eller samarbeta kring ett projekt? Öppna kontaktformuläret nedan
                 och skicka ett meddelande.
@@ -81,7 +84,7 @@
 
             <!-- JS: Öppnar eller stänger kontaktformulärspanelen när användaren klickar på knappen -->
             <button type="button" class="contact-section__toggle" data-js-action="toggle-contact"
-                data-js-info="contact-panel" aria-expanded="true" aria-controls="contact-panel">
+                data-info="contact-panel" aria-expanded="true" aria-controls="contact-panel">
                 Visa / dölj kontaktformulär
             </button>
 
@@ -89,14 +92,12 @@
                 <form class="contact-form" action="tack.php" method="post">
                     <div class="contact-form__group">
                         <label class="contact-form__label" for="sender-name">Ditt namn (obligatoriskt)</label>
-                        <input class="contact-form__input" type="text" id="sender-name" name="sender_name" required
-                            autocomplete="name">
+                        <input class="contact-form__input" type="text" id="sender-name" name="sender_name" required>
                     </div>
 
                     <div class="contact-form__group">
                         <label class="contact-form__label" for="sender-email">Din e-postadress (obligatoriskt)</label>
-                        <input class="contact-form__input" type="email" id="sender-email" name="sender_email" required
-                            autocomplete="email">
+                        <input class="contact-form__input" type="email" id="sender-email" name="sender_email" required>
                     </div>
 
                     <div class="contact-form__group">
