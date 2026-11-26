@@ -4,25 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kompetenser – Alex Andersson</title>
-    <meta name="description" content="En redovisning av projekt som systemutvecklaren Alex Andersson har gjort. ">
+    <title>Projekt – Alex Andersson</title>
+    <meta name="description"
+        content="En redovisning av systemutvecklings- och webbprojekt som Alex Andersson har utvecklat.">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
 
 <body>
-<main>
-    <header class="site-header"> <!-- En navigeringslista över hemsidan -->
+    <header class="site-header">
         <nav class="main-nav" aria-label="Huvudmeny">
             <ul class="main-nav__list">
                 <li class="main-nav__item">
-                    <a class="main-nav__link main-nav__link--active" href="index.html" aria-current="page">Om mig</a>
+                    <a class="main-nav__link" href="index.html">Om mig</a>
                 </li>
                 <li class="main-nav__item">
                     <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
                 </li>
                 <li class="main-nav__item">
-                    <a class="main-nav__link" href="projekt.html">Projekt</a>
+                    <a class="main-nav__link main-nav__link--active" href="projekt.html" aria-current="page">Projekt</a>
                 </li>
                 <li class="main-nav__item">
                     <a class="main-nav__link" href="utbildning.html">Utbildning och erfarenhet</a>
@@ -30,53 +30,128 @@
                 <li class="main-nav__item">
                     <a class="main-nav__link" href="referenser.html">Referenser</a>
                 </li>
+                <li class="main-nav__item">
+                    <a class="main-nav__link" href="referenser.html#kontakt">Kontakt</a>
+                </li>
             </ul>
         </nav>
     </header>
 
+    <main class="main-content">
+        <section class="projects-section" aria-labelledby="projects-heading">
+            <h1 id="projects-heading" class="projects-section__title">Mina projekt</h1>
+            <p class="projects-section__intro">
+                Här är några av de projekt jag har utvecklat under min utbildning, från grundläggande webbsidor till
+                fullständiga system med databaskoppling.
+            </p>
 
-<section id="projekt">
-      <h2>Mina projekt</h2>
-      <p>Här är några av de projekt jag har gjort.</p>
+            <div class="projects-section__grid">
+                <article class="project-card" aria-labelledby="proj-1-title">
+                    <h2 id="proj-1-title" class="project-card__title">Projekt 1 – Matsidan</h2>
+                    <p class="project-card__description">
+                        Matsidan var en enkel hemsida med HTML och CSS som jag och några andra skapade i första kursen.
+                        Den handlade om maträtter som vi gillade och delade med oss hur vi gjorde dessa maträtter.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">HTML5</li>
+                        <li class="project-card__tech-item">CSS3</li>
+                    </ul>
+                    <!-- JS: Visar eller döljer extra teknisk information om projektet vid klick -->
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-js-info="project-1">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-1-details" aria-live="polite"></p>
+                </article>
 
-      <article class="projektkort1">
-        <h3>Projekt 1 - Matsidan </h3>
-        <p>Matsidan var en enkel hemsida med HTML och CSS som jag och några andra skapade i första kursen. Den handlade om maträtter som vi gillade och delade med oss hur vi gjorde dessa maträtter.</p>
-      </article>
+                <article class="project-card" aria-labelledby="proj-2-title">
+                    <h2 id="proj-2-title" class="project-card__title">Projekt 2 – Studentportalen</h2>
+                    <p class="project-card__description">
+                        Studentportalen var ett projekt där jag utvecklade en enklare webbapplikation för studenter.
+                        Tanken var att samla viktig information på ett och samma ställe, exempelvis kursinformation,
+                        scheman och inlämningsuppgifter. Projektet introducerade JavaScript och mer interaktiv
+                        funktionalitet.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">HTML5</li>
+                        <li class="project-card__tech-item">CSS3</li>
+                        <li class="project-card__tech-item">JavaScript</li>
+                    </ul>
+                    <!-- JS: Visar eller döljer extra teknisk information om projektet vid klick -->
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-js-info="project-2">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-2-details" aria-live="polite"></p>
+                </article>
 
-     <article class="projektkort2" >
-        <h3>Projekt 2 - Studentportalen</h3>
-        <p>Studentportalen var ett projekt där jag utvecklade en enklare webbapplikation för studenter. Tanken var att samla viktig information på ett och samma ställe, exempelvis kursinformation, scheman och inlämningsuppgifter. Projektet introducerade JavaScript och mer interaktiv funktionalitet.</p>
-     </article>    
+                <article class="project-card" aria-labelledby="proj-3-title">
+                    <h2 id="proj-3-title" class="project-card__title">Projekt 3 – Lagerhanteringssystem</h2>
+                    <p class="project-card__description">
+                        Lagerhanteringssystemet var ett projekt där jag utvecklade ett system för att hålla koll på
+                        produkter, lagersaldo och beställningar. Systemet gjorde det möjligt att lägga till, ändra och
+                        ta bort produkter samt spara information i en databas.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">C#</li>
+                        <li class="project-card__tech-item">SQL</li>
+                    </ul>
+                    <!-- JS: Visar eller döljer extra teknisk information om projektet vid klick -->
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-js-info="project-3">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-3-details" aria-live="polite"></p>
+                </article>
 
-     <article class="projektkort3">
-        <h3>Projekt 3 - Lagerhanteringssystem</h3>
-        <p>Lagerhanteringssystemet var ett projekt där jag utvecklade ett system för att hålla koll på produkter, lagersaldo och beställningar. Systemet gjorde det möjligt att lägga till, ändra och ta bort produkter samt spara information i en databas.</p>
-     </article>
+                <article class="project-card" aria-labelledby="proj-4-title">
+                    <h2 id="proj-4-title" class="project-card__title">Projekt 4 – Bokningssystem</h2>
+                    <p class="project-card__description">
+                        Bokningssystemet var ett mer avancerat projekt där jag utvecklade en webbapplikation för att
+                        hantera bokningar åt en bilverkstad. Användare kunde skapa konton, logga in, boka tider och
+                        hantera sina befintliga bokningar. Projektet innefattade även databaskoppling, användarhantering
+                        och validering av information.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">PHP</li>
+                        <li class="project-card__tech-item">PostgreSQL</li>
+                        <li class="project-card__tech-item">HTML &amp; CSS</li>
+                    </ul>
+                    <!-- JS: Visar eller döljer extra teknisk information om projektet vid klick -->
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-js-info="project-4">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-4-details" aria-live="polite"></p>
+                </article>
 
-     <article class="projektkort4">
-        <h3>Projekt 4 - Bokningssystem</h3>
-        <p>Bokningssystemet var ett mer avancerat projekt där jag utvecklade en webbapplikation för att hantera bokningar åt en bilverkstad. Användare kunde skapa konton, logga in, boka tider och hantera sina befintliga bokningar. Projektet innefattade även databaskoppling, användarhantering och validering av information.</p>
-     </article>
-     
-     
-     <article class="projektkort5"> 
-        <h3>Projekt 5 - E-handelssystem</h3>
-        <p>E-handelssystemet var ett större projekt där jag utvecklade en webbapplikation för försäljning av produkter online. Systemet innehöll funktioner för användarregistrering, inloggning, produktsökning, varukorg och orderhantering. Projektet fokuserade även på säkerhet, databashantering och hur olika delar av ett system samverkar.</p>
-     </article>
+                <article class="project-card" aria-labelledby="proj-5-title">
+                    <h2 id="proj-5-title" class="project-card__title">Projekt 5 – E-handelssystem</h2>
+                    <p class="project-card__description">
+                        E-handelssystemet var ett större projekt där jag utvecklade en webbapplikation för försäljning
+                        av produkter online. Systemet innehöll funktioner för användarregistrering, inloggning,
+                        produktsökning, varukorg och orderhantering. Projektet fokuserade även på säkerhet,
+                        databashantering och hur olika delar av ett system samverkar.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">Fullstack</li>
+                        <li class="project-card__tech-item">Databas &amp; Säkerhet</li>
+                    </ul>
+                    <!-- JS: Visar eller döljer extra teknisk information om projektet vid klick -->
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-js-info="project-5">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-5-details" aria-live="polite"></p>
+                </article>
+            </div>
+        </section>
+    </main>
 
-
-     
-     <!-- JS: Visar eller döljer extra bakgrundsinformation om Alex när användaren klickar på knappen -->
-            <button type="button" class="about-section__button" data-js-action="toggle-bio" data-bio-id="extra-info">
-                Läs mer om mina intressen
-            </button>
-            <p class="about-section__extra" data-js-target="bio-details" aria-live="polite"></p>
-</main>
-     
-     
-     <footer class="site-footer">
-        <p class="site-footer__text">&copy; 2026 Alex Andersson. Byggd med semantisk HTML, BEM och separation of concerns.</p>
+    <footer class="site-footer">
+        <p class="site-footer__text">&copy; 2026 Alex Andersson. Byggd med semantisk HTML, BEM och separation of
+            concerns.</p>
     </footer>
 </body>
+
 </html>
