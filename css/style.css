@@ -2,7 +2,7 @@
    GLOBALA KOMPONENTER (Används på alla sidor + tack.php)
    ========================================================================== */
 
-   body {
+body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
     margin: 0;
@@ -56,8 +56,11 @@
 }
 
 .about-section {}
+
 .about-section__title {}
+
 .about-section__intro {}
+
 .about-section__goal {}
 
 .about-section__button {
@@ -100,7 +103,9 @@
 
 /* KOMPETENSER (kompetenser.html) */
 .skills-section {}
+
 .skills-section__title {}
+
 .skills-section__intro {}
 
 .skills-section__groups {
@@ -150,13 +155,11 @@
     margin-bottom: 6px;
 }
 
-.skill-card__definitions {}
-.skill-card__term {}
-.skill-card__description {}
-
 /* PROJEKT (projekt.html) */
 .projects-section {}
+
 .projects-section__title {}
+
 .projects-section__intro {}
 
 .projects-section__grid {
@@ -177,9 +180,6 @@
     margin-top: 0;
 }
 
-.project-card__figure {}
-.project-card__image {}
-.project-card__caption {}
 .project-card__description {}
 
 .project-card__tech-list {
@@ -207,7 +207,9 @@
 
 /* UTBILDNING OCH ERFARENHET (utbildning.html) */
 .resume-section {}
+
 .resume-section__title {}
+
 .resume-section__intro {}
 
 .resume-section__sort-button {
@@ -246,7 +248,9 @@
 
 /* REFERENSER (referenser.html - Egen vald sida) */
 .references-section {}
+
 .references-section__title {}
+
 .references-section__intro {}
 
 .references-section__list {
@@ -287,6 +291,7 @@
 }
 
 .contact-section__title {}
+
 .contact-section__links {}
 
 .contact-section__link {
@@ -340,10 +345,10 @@
     background-color: #444444;
 }
 
-.contact-form__feedback {}
-
 .confirmation-section {}
+
 .confirmation-section__title {}
+
 .confirmation-section__message {}
 
 .confirmation-section__summary {
