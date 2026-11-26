@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kompetenser – Alex Andersson</title>
-    <meta name="description" content="En redovisning av kompetenser som systemutvecklaren Alex Andersson har.">
+    <meta name="description"
+        content="En redovisning av tekniska kompetenser, programmeringsspråk och arbetsmetoder som systemutvecklaren Alex Andersson behärskar.">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -15,10 +16,11 @@
         <nav class="main-nav" aria-label="Huvudmeny">
             <ul class="main-nav__list">
                 <li class="main-nav__item">
-                    <a class="main-nav__link main-nav__link--active" href="index.html" aria-current="page">Om mig</a>
+                    <a class="main-nav__link" href="index.html">Om mig</a>
                 </li>
                 <li class="main-nav__item">
-                    <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+                    <a class="main-nav__link main-nav__link--active" href="kompetenser.html"
+                        aria-current="page">Kompetenser</a>
                 </li>
                 <li class="main-nav__item">
                     <a class="main-nav__link" href="projekt.html">Projekt</a>
@@ -29,40 +31,68 @@
                 <li class="main-nav__item">
                     <a class="main-nav__link" href="referenser.html">Referenser</a>
                 </li>
-               
+                <li class="main-nav__item">
+                    <a class="main-nav__link" href="referenser.html#kontakt">Kontakt</a>
+                </li>
             </ul>
         </nav>
     </header>
 
-<main class="main-content">
-        <section class="about-section" aria-labelledby="about-heading">
-            <h1 id="about-heading" class="about-section__title">Kompetenser – Alex Andersson</h1> <!-- Visar rubriken av denna sida.-->
+    <main class="main-content">
+        <section class="skills-section" aria-labelledby="skills-heading">
+            <h1 id="skills-heading" class="skills-section__title">Kompetenser – Alex Andersson</h1>
+            <p class="skills-section__intro">
+                Här presenteras mina tekniska kunskaper inom programmering, databaser, systemdesign och agila
+                arbetsmetoder.
+            </p>
 
+            <!-- JS: Filtrerar kompetenskorten utifrån vald kategori när användaren klickar på en knapp -->
+            <div class="skills-filter" role="group" aria-label="Filtrera kompetenser">
+                <button type="button" class="skills-filter__button skills-filter__button--active"
+                    data-js-action="filter-skills" data-js-info="all">
+                    Alla kompetenser
+                </button>
+                <button type="button" class="skills-filter__button" data-js-action="filter-skills"
+                    data-js-info="programming">
+                    Programmering &amp; Databaser
+                </button>
+                <button type="button" class="skills-filter__button" data-js-action="filter-skills"
+                    data-js-info="methods">
+                    Systemutveckling &amp; Metodik
+                </button>
+            </div>
 
-<ul class="kompetens-list"> <!-- En lista över kompetenser som denna utvecklare har-->
-    <li>Grundläggande programmering i C#, Python, Java och C++</li>
-    <li>Kan hantera databaser som SQL och PostgreSQL</li>
-    <li>Grundläggande förståelse om Systemutveckling och systemdesign.</li>
-    <li>Arbetat i agila arbetsmetoder som Scrum och Kaban</li>
-    <li>Förståelse för objektorienterad programmering (OOP).</li>
-    <li>Grundläggande kunskaper inom kravhantering och systemanalys.</li>
-    <li>Förmåga att analysera problem och identifiera tekniska lösningar.</li>
-    <li> God samarbetsförmåga och vana att arbeta i gruppbaserade projekt.</li>
-</ul>
+            <div class="skills-section__groups" data-js-target="skills-list">
+                <article class="skill-card" aria-labelledby="prog-heading">
+                    <h2 id="prog-heading" class="skill-card__title">Programmering och databaser</h2>
+                    <ul class="skill-card__list">
+                        <li class="skill-card__item">Grundläggande programmering i C#, Python, Java och C++.</li>
+                        <li class="skill-card__item">Kan hantera relationsdatabaser som SQL och PostgreSQL.</li>
+                        <li class="skill-card__item">Förståelse för objektorienterad programmering (OOP).</li>
+                    </ul>
+                </article>
 
+                <article class="skill-card" aria-labelledby="methods-heading">
+                    <h2 id="methods-heading" class="skill-card__title">Systemutveckling och arbetssätt</h2>
+                    <ul class="skill-card__list">
+                        <li class="skill-card__item">Grundläggande förståelse för systemutveckling och systemdesign.
+                        </li>
+                        <li class="skill-card__item">Arbetat i agila arbetsmetoder som Scrum och Kanban.</li>
+                        <li class="skill-card__item">Grundläggande kunskaper inom kravhantering och systemanalys.</li>
+                        <li class="skill-card__item">Förmåga att analysera problem och identifiera tekniska lösningar.
+                        </li>
+                        <li class="skill-card__item">God samarbetsförmåga och vana att arbeta i gruppbaserade projekt.
+                        </li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
 
-
-
-
-<!-- JS: Visar eller döljer extra bakgrundsinformation om Alex när användaren klickar på knappen -->
-            <button type="button" class="about-section__button" data-js-action="toggle-bio" data-bio-id="extra-info">
-                Läs mer om mina intressen
-            </button>
-            <p class="about-section__extra" data-js-target="bio-details" aria-live="polite"></p>
- </main>
-
-<footer class="site-footer">
-        <p class="site-footer__text">&copy; 2026 Alex Andersson. Byggd med semantisk HTML, BEM och separation of concerns.</p>
+    <footer class="site-footer">
+        <p class="site-footer__text">&copy; 2026 Alex Andersson. Byggd med semantisk HTML, BEM och separation of
+            concerns.</p>
     </footer>
 </body>
+
 </html>

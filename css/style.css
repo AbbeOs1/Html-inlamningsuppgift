@@ -32,86 +32,89 @@
 
 /* KOMPETENSER (kompetenser.html) */
 .skills-section {}
-.skills-section__title{}
-.skills-section__intro{}
-.skills-section__groups{}
+.skills-section__title {}
+.skills-section__intro {}
+.skills-section__groups {}
 
 .skills-filter {}
-.skills-filter__button{}
-.skills-filter__button--active{}
+.skills-filter__button {}
+.skills-filter__button--active {}
 
-.skill-card{}
-.skill-card__title{}
-.skill-card__list{}
-.skill-card__item{}
-.skill-card__definitions{}
-.skill-card__term{}
-.skill-card__description{}
+.skill-card {}
+.skill-card__title {}
+.skill-card__list {}
+.skill-card__item {}
+.skill-card__definitions {}
+.skill-card__term {}
+.skill-card__description {}
 
 /* PROJEKT (projekt.html) */
 
-   .projects-section {}
-   .projects-section__title {}
-   .projects-section__intro {}
-   .projects-section__grid {}
-   
-   .project-card {}
-   .project-card__title {}
-   .project-card__figure {}
-   .project-card__image {}
-   .project-card__caption {}
-   .project-card__description {}
-   .project-card__tech-list {}
-   .project-card__tech-item {}
-   .project-card__button {}
-   .project-card__details {}
-   
+.projects-section {}
+.projects-section__title {}
+.projects-section__intro {}
+.projects-section__grid {}
+
+.project-card {}
+.project-card__title {}
+.project-card__figure {}
+.project-card__image {}
+.project-card__caption {}
+.project-card__description {}
+.project-card__tech-list {}
+.project-card__tech-item {}
+.project-card__button {}
+.project-card__details {}
+
 /* UTBILDNING OCH ERFARENHET (utbildning.html) */
-   
-   .resume-section {}
-   .resume-section__title {}
-   .resume-section__intro {}
-   .resume-section__group {}
-   .resume-section__subtitle {}
-   
-   .timeline-item {}
-   .timeline-item__title {}
-   .timeline-item__meta {}
-   .timeline-item__description {}
-   
+
+.resume-section {}
+.resume-section__title {}
+.resume-section__intro {}
+.resume-section__sort-button {}
+.resume-section__group {}
+.resume-section__subtitle {}
+
+.timeline-item {}
+.timeline-item__title {}
+.timeline-item__meta {}
+.timeline-item__description {}
+
 /* REFERENSER (referenser.html - Egen vald sida) */
-      
-   .references-section {}
-   .references-section__title {}
-   .references-section__intro {}
-   .references-section__list {}
-   
-   .reference-card {}
-   .reference-card__quote {}
-   .reference-card__author {}
-   .reference-card__role {}
-   
-/* KONTAKT & FORMULÄR (kontakt.html + tack.php) */
-   
-   .contact-section {}
-   .contact-section__title {}
-   .contact-section__intro {}
-   
-   .contact-form {}
-   .contact-form__group {}
-   .contact-form__label {}
-   .contact-form__input {}
-   .contact-form__select {}
-   .contact-form__textarea {}
-   .contact-form__button {}
-   .contact-form__feedback {}
-   
-   .confirmation-section {}
-   .confirmation-section__title {}
-   .confirmation-section__message {}
-   .confirmation-section__summary {}
-   .confirmation-section__term {}
-   .confirmation-section__data {}
-   .confirmation-section__link {}
-   .contact-section__toggle {}
-   .contact-section__panel {}
+
+.references-section {}
+.references-section__title {}
+.references-section__intro {}
+.references-section__list {}
+
+.reference-card {}
+.reference-card__quote {}
+.reference-card__author {}
+.reference-card__role {}
+
+/* KONTAKT & FORMULÄR (referenser.html + tack.php) */
+
+.contact-section {}
+.contact-section__title {}
+.contact-section__links {}
+.contact-section__link {}
+.contact-section__intro {}
+.contact-section__toggle {}
+.contact-section__panel {}
+
+.contact-form {}
+.contact-form__group {}
+.contact-form__label {}
+.contact-form__input {}
+.contact-form__select {}
+.contact-form__textarea {}
+.contact-form__button {}
+.contact-form__feedback {}
+
+.confirmation-section {}
+.confirmation-section__title {}
+.confirmation-section__message {}
+.confirmation-section__summary {}
+.confirmation-section__term {}
+.confirmation-section__data {}
+.confirmation-section__link {}
