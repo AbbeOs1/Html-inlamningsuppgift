@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
    for (let i = 0; i < filterButtons.length; i++) {
       filterButtons[i].addEventListener("click", function () {
-         const filter = this.getAttribute("data-js-info");
+         const filter = this.getAttribute("data-info");
 
          // Ta bort aktiv klass från alla knappar och lägg på den klickade
          for (let j = 0; j < filterButtons.length; j++) {
@@ -55,7 +55,7 @@ const projectButtons = document.querySelectorAll('[data-js-action="toggle-projec
 
 for (let i = 0; i < projectButtons.length; i++) {
    projectButtons[i].addEventListener("click", function () {
-      const projectId = this.getAttribute("data-js-info");
+      const projectId = this.getAttribute("data-info");
       const target = document.querySelector('[data-js-target="' + projectId + '-details"]');
 
          if (target) {
