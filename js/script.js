@@ -50,13 +50,13 @@ document.addEventListener("DOMContentLoaded", function () {
       });
    }
 
-   // 3. PROJEKT (projekt.html): Visa / dölj tekniska detaljer per projekt
-   const projectButtons = document.querySelectorAll('[data-js-action="toggle-project-details"]');
+// 3. PROJEKT (projekt.html): Visa / dölj tekniska detaljer per projekt
+const projectButtons = document.querySelectorAll('[data-js-action="toggle-project-details"]');
 
-   for (let i = 0; i < projectButtons.length; i++) {
-      projectButtons[i].addEventListener("click", function () {
-         const projectId = button.getAttribute('data-js-info');
-         const target = document.querySelector('[data-js-target="' + projectId + '-details"]');
+for (let i = 0; i < projectButtons.length; i++) {
+   projectButtons[i].addEventListener("click", function () {
+      const projectId = this.getAttribute("data-js-info");
+      const target = document.querySelector('[data-js-target="' + projectId + '-details"]');
 
          if (target) {
             if (target.textContent === "") {
